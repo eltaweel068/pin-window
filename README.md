@@ -10,9 +10,9 @@ Pin the focused window to all workspaces and keep it always on top. Useful for b
 
 ## Demo
 
-[![Pin Window keeps a video visible across workspaces](demo-preview.png)](Pin-Window-Motion.mp4)
+[![Pin Window demo showing workspace switching, opacity adjustment and window positioning](demo-preview.gif)](Pin-Window-Motion.mp4)
 
-[Watch the 21-second demo](Pin-Window-Motion.mp4) · [Original screen recording](pin-window-demo.mp4)
+[Watch the demo with sound (MP4, 21 seconds)](Pin-Window-Motion.mp4) · [Original screen recording](pin-window-demo.mp4)
 
 ---
 
@@ -106,7 +106,7 @@ The issue did not get attention, so I built this GNOME Shell extension instead.
 ```
 .
 ├── Pin-Window-Motion.mp4
-├── demo-preview.png
+├── demo-preview.gif
 ├── pin-window-demo.mp4
 ├── install.sh
 ├── README.md
