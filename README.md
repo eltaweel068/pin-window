@@ -1,7 +1,7 @@
 # Pin Window
 
 ![License: GPL-2.0](https://img.shields.io/badge/License-GPL--2.0-blue.svg)
-![GNOME Shell](https://img.shields.io/badge/GNOME%20Shell-45%20%E2%80%93%2050-4A86CF.svg)
+![GNOME Shell](https://img.shields.io/badge/GNOME%20Shell-45%20%E2%80%93%2051-4A86CF.svg)
 ![Platform](https://img.shields.io/badge/Platform-Linux-orange.svg)
 
 Pin the focused window to all workspaces and keep it always on top. Useful for browser picture-in-picture windows, video popups, chat windows, and any window you want to keep visible while you work.
@@ -10,7 +10,9 @@ Pin the focused window to all workspaces and keep it always on top. Useful for b
 
 ## Demo
 
-[▶ Watch the demo video ](https://raw.githubusercontent.com/eltaweel068/pin-window/main/pin-window-demo.mp4)
+[![Pin Window keeps a video visible across workspaces](demo-preview.png)](Pin-Window-Motion.mp4)
+
+[Watch the 21-second demo](Pin-Window-Motion.mp4) · [Original screen recording](pin-window-demo.mp4)
 
 ---
 
@@ -103,6 +105,8 @@ The issue did not get attention, so I built this GNOME Shell extension instead.
 
 ```
 .
+├── Pin-Window-Motion.mp4
+├── demo-preview.png
 ├── pin-window-demo.mp4
 ├── install.sh
 ├── README.md

@@ -4,6 +4,4 @@ __pycache__/
 .venv/
 .DS_Store
 
-*.md
-LICENSE
-.github/
+*.bundle
